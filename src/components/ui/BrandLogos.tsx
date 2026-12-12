@@ -296,3 +296,85 @@ export const GraphQlLogo: React.FC<LogoProps> = ({ className = 'w-12 h-12', styl
     <circle cx="19" cy="38" r="8" fill="#E10098" />
   </svg>
 );
+
+// 19. ADOBE PREMIERE PRO (Official deep navy #00005B tile with lavender-blue #9999FF Pr)
+export const PremiereProLogo: React.FC<LogoProps> = ({ className = 'w-12 h-12', style }) => (
+  <svg viewBox="0 0 128 128" className={className} style={style} fill="none" xmlns="http://www.w3.org/2000/svg">
+    <rect x="6" y="6" width="116" height="116" rx="24" fill="#00005B" stroke="#9999FF" strokeWidth="4" />
+    <text
+      x="64"
+      y="84"
+      textAnchor="middle"
+      fill="#9999FF"
+      fontFamily="'Space Grotesk', system-ui, -apple-system, sans-serif"
+      fontWeight="800"
+      fontSize="58"
+      letterSpacing="-2"
+    >
+      Pr
+    </text>
+  </svg>
+);
+
+// 20. ADOBE AFTER EFFECTS (Official deep indigo #00005B tile with soft violet #9999FF Ae)
+export const AfterEffectsLogo: React.FC<LogoProps> = ({ className = 'w-12 h-12', style }) => (
+  <svg viewBox="0 0 128 128" className={className} style={style} fill="none" xmlns="http://www.w3.org/2000/svg">
+    <rect x="6" y="6" width="116" height="116" rx="24" fill="#00005B" stroke="#B794F4" strokeWidth="4" />
+    <text
+      x="64"
+      y="84"
+      textAnchor="middle"
+      fill="#C4B5FD"
+      fontFamily="'Space Grotesk', system-ui, -apple-system, sans-serif"
+      fontWeight="800"
+      fontSize="56"
+      letterSpacing="-2"
+    >
+      Ae
+    </text>
+  </svg>
+);
+
+// 21. DAVINCI RESOLVE (Iconic RGB color wheel triad on dark studio aperture)
+export const DaVinciResolveLogo: React.FC<LogoProps> = ({ className = 'w-12 h-12', style }) => (
+  <svg viewBox="0 0 128 128" className={className} style={style} fill="none" xmlns="http://www.w3.org/2000/svg">
+    <circle cx="64" cy="64" r="56" fill="#0F172A" stroke="#38BDF8" strokeWidth="4" strokeOpacity="0.6" />
+    <circle cx="64" cy="39" r="21" fill="#38BDF8" fillOpacity="0.92" />
+    <circle cx="43" cy="76" r="21" fill="#F43F5E" fillOpacity="0.92" />
+    <circle cx="85" cy="76" r="21" fill="#10B981" fillOpacity="0.92" />
+    <circle cx="64" cy="64" r="11" fill="#0F172A" />
+    <circle cx="64" cy="64" r="5" fill="#F8FAFC" />
+  </svg>
+);
+
+// 22. ADOBE PHOTOSHOP (Official deep blue #001E36 tile with vibrant sky #31A8FF Ps)
+export const PhotoshopLogo: React.FC<LogoProps> = ({ className = 'w-12 h-12', style }) => (
+  <svg viewBox="0 0 128 128" className={className} style={style} fill="none" xmlns="http://www.w3.org/2000/svg">
+    <rect x="6" y="6" width="116" height="116" rx="24" fill="#001E36" stroke="#31A8FF" strokeWidth="4" />
+    <text
+      x="64"
+      y="84"
+      textAnchor="middle"
+      fill="#31A8FF"
+      fontFamily="'Space Grotesk', system-ui, -apple-system, sans-serif"
+      fontWeight="800"
+      fontSize="58"
+      letterSpacing="-2"
+    >
+      Ps
+    </text>
+  </svg>
+);
+
+// 23. CANVA (Official vibrant teal-cyan #00C4CC emblem with bold white C)
+export const CanvaLogo: React.FC<LogoProps> = ({ className = 'w-12 h-12', style }) => (
+  <svg viewBox="0 0 128 128" className={className} style={style} fill="none" xmlns="http://www.w3.org/2000/svg">
+    <circle cx="64" cy="64" r="58" fill="#00C4CC" />
+    <circle cx="64" cy="64" r="50" fill="#00B4D8" fillOpacity="0.45" />
+    <path
+      d="M84.5 76.5c-4.2 8.2-11.8 14.2-21.5 14.2-14.2 0-24-11.5-24-26.7 0-16.5 10.8-29 25.5-29 9.5 0 16.5 4.8 19.2 11.8 1.1 2.8-.6 5.9-3.6 6.4-2.6.4-4.9-1-6-3.4-1.8-3.9-5.1-6.2-9.8-6.2-8.8 0-14.8 8.3-14.8 20.1 0 10.6 5.4 18.2 13.8 18.2 5.6 0 9.6-3.1 12.2-8.2 1.3-2.5 4.3-3.5 6.8-2.2 2.4 1.2 3.4 4.3 2.2 5z"
+      fill="#FFFFFF"
+    />
+  </svg>
+);
+

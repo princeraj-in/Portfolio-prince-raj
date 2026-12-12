@@ -139,6 +139,18 @@ export const skillsData = [
       { name: 'Cloudinary CDN', level: 88, description: 'Adaptive media delivery, transformations & streaming compression' },
     ],
   },
+  {
+    id: 'creative-media',
+    name: 'Creative & Media Production',
+    skills: [
+      { name: 'Adobe Premiere Pro', level: 92, description: 'YouTube long-form editing, high-retention Instagram Reels & Shorts, storytelling pacing & sound design' },
+      { name: 'Adobe After Effects', level: 88, description: 'Motion graphics, VFX animations, kinetic typography, product promos & compositing' },
+      { name: 'DaVinci Resolve', level: 87, description: 'Node-based color grading, cinematic look development & Fairlight audio finishing' },
+      { name: 'Adobe Photoshop', level: 93, description: 'High-CTR YouTube thumbnails, posters, social graphics & precision photo manipulation' },
+      { name: 'Figma', level: 90, description: 'UI/UX interface design, component design systems, interactive prototypes & brand identity' },
+      { name: 'Canva', level: 95, description: 'Social media graphics, carousel templates, startup pitch decks & campaign creatives' },
+    ],
+  },
 ];
 
 export const projectsData = [
@@ -272,8 +284,14 @@ ${projectsSummary}
 Verified Global Accreditations & Certifications:
 ${credentialsSummary}
 
-Technical Arsenal:
+Technical & Creative Arsenal:
 ${skillsSummary}
+
+Creative & Media Use Cases:
+  * YouTube & Reels Video Editing: Long-form YouTube edits, Instagram Reels & Shorts, retention pacing, sound design (Premiere Pro, DaVinci Resolve)
+  * Motion Graphics & VFX Animations: Kinetic typography, SaaS & app launch promos, VFX compositing, logo stings (After Effects, Premiere Pro, DaVinci Resolve)
+  * Thumbnails, Posters & Social Graphics: High-CTR YouTube thumbnails, event & campaign posters, social carousels (Photoshop, Canva)
+  * UI/UX Design & Brand Identity: Web & mobile UI design systems, interactive prototypes, brand identity kits & pitch decks (Figma, Photoshop, Canva)
 
 Direct Contact Channels:
 - Primary Email: ${profileData.contact.primaryEmail}

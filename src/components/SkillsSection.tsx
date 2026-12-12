@@ -34,9 +34,9 @@ export const SkillsSection: React.FC = () => {
 
           <motion.p
             variants={itemFadeUp}
-            className="text-slate-400 text-sm md:text-base max-w-xl mx-auto"
+            className="text-slate-400 text-sm md:text-base max-w-2xl mx-auto"
           >
-            Interactive suite of industry-standard toolchains, deep learning libraries, and high-performance computing platforms.
+            Interactive suite of AI frameworks, full-stack toolchains, cloud platforms, and creative design & video production software.
           </motion.p>
         </motion.div>
 

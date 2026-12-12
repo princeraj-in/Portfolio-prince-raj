@@ -65,4 +65,17 @@ export const skillsData: SkillCategory[] = [
       { name: 'Cloudinary CDN', level: 88, description: 'Adaptive media delivery, transformations & streaming compression', category: 'tools' },
     ],
   },
+  {
+    id: 'creative-media',
+    name: 'Creative & Media Production',
+    iconName: 'Film',
+    skills: [
+      { name: 'Adobe Premiere Pro', level: 92, description: 'YouTube long-form editing, high-retention Instagram Reels & Shorts, pacing & sound design', category: 'creative-media' },
+      { name: 'Adobe After Effects', level: 88, description: 'Motion graphics, VFX compositing, kinetic typography, logo stings & SaaS product launch animations', category: 'creative-media' },
+      { name: 'DaVinci Resolve', level: 87, description: 'Node-based color grading, cinematic LUT workflows & Fairlight audio finishing', category: 'creative-media' },
+      { name: 'Adobe Photoshop', level: 93, description: 'High-CTR YouTube thumbnails, photo manipulation, event posters & key visual compositing', category: 'creative-media' },
+      { name: 'Figma', level: 90, description: 'Web & mobile UI/UX design systems, interactive prototypes & brand identity kits', category: 'creative-media' },
+      { name: 'Canva', level: 95, description: 'Rapid social media carousels, startup pitch decks, brand kits & campaign creatives', category: 'creative-media' },
+    ],
+  },
 ];

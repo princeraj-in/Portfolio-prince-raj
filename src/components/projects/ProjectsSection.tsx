@@ -1,86 +1,91 @@
-import React, { useState } from 'react';
+import React, { useState, useRef } from 'react';
 import { motion, AnimatePresence } from 'motion/react';
-import { FolderGit2 } from 'lucide-react';
-import { staggerContainer, itemFadeUp, itemPop } from '../../lib/animations';
-import { projectsData, type ProjectData } from '../../data/projects';
+import { projectsData } from '../../data/projects';
+import type { ProjectData } from '../../data/projects';
 import { ProjectCard } from './ProjectCard';
 import { ProjectDetailModal } from './ProjectDetailModal';
 
 export const ProjectsSection: React.FC = () => {
   const [selectedProject, setSelectedProject] = useState<ProjectData | null>(null);
-  const [triggerEl, setTriggerEl] = useState<HTMLElement | null>(null);
+  const triggerElementRef = useRef<HTMLElement | null>(null);
 
-  const handleOpenModal = (project: ProjectData, trigger: HTMLElement) => {
+  const handleOpenDetail = (project: ProjectData, triggerEl?: HTMLElement | null) => {
+    triggerElementRef.current = triggerEl || (document.activeElement as HTMLElement | null);
     setSelectedProject(project);
-    setTriggerEl(trigger);
   };
 
-  const handleCloseModal = () => {
+  const handleCloseDetail = () => {
     setSelectedProject(null);
   };
 
   return (
-    <section id="projects" className="relative py-16 sm:py-24 z-10 overflow-hidden">
-      {/* Dynamic Background Light Aura */}
-      <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[700px] sm:w-[1000px] h-[500px] sm:h-[700px] bg-[radial-gradient(ellipse_at_center,rgba(6,182,212,0.08)_0%,rgba(16,185,129,0.04)_40%,transparent_70%)] pointer-events-none" />
+    <section
+      id="projects"
+      className="relative py-24 sm:py-32 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto z-20"
+    >
+      {/* Subtle Ambient Atmospheric Wash */}
+      <div
+        className="pointer-events-none absolute top-28 left-1/2 -translate-x-1/2 w-[min(92vw,900px)] h-[360px] rounded-full opacity-40 dark:opacity-25 blur-[130px] -z-10"
+        style={{
+          background:
+            'radial-gradient(ellipse at 30% 50%, rgba(6, 182, 212, 0.22), transparent 60%), radial-gradient(ellipse at 75% 50%, rgba(16, 185, 129, 0.18), transparent 60%)',
+        }}
+        aria-hidden="true"
+      />
 
-      <div className="container px-4 sm:px-6 mx-auto max-w-6xl relative z-10 min-w-0">
-        {/* Staggered Section Header */}
+      {/* Editorial Section Header */}
+      <div className="mb-14 sm:mb-20 flex flex-col lg:flex-row lg:items-end justify-between gap-6 pb-8 border-b border-slate-200/80 dark:border-white/[0.08]">
         <motion.div
-          variants={staggerContainer}
-          initial="hidden"
-          whileInView="visible"
-          viewport={{ once: true, margin: '-60px' }}
-          className="text-center mb-10 sm:mb-14 min-w-0"
+          initial={{ opacity: 0, y: 18 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          viewport={{ once: true, amount: 0.3 }}
+          transition={{ duration: 0.65, ease: [0.22, 1, 0.36, 1] }}
+          className="space-y-3"
         >
-          <motion.div
-            variants={itemPop}
-            className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-cyan-500/10 border border-cyan-500/30 text-xs font-black uppercase tracking-wider text-cyan-400 mb-3 sm:mb-4 shadow-[0_0_25px_rgba(6,182,212,0.2)]"
-          >
-            <FolderGit2 className="w-3.5 h-3.5 flex-shrink-0 text-cyan-400" />
-            <span>FEATURED PRODUCTION PLATFORMS</span>
-          </motion.div>
+          <p className="font-mono text-xs font-semibold uppercase tracking-[0.22em] text-slate-500 dark:text-slate-400">
+            Selected Production Work{' '}
+            <span className="mx-1.5 text-slate-300 dark:text-slate-600">·</span>{' '}
+            <span className="text-cyan-600 dark:text-cyan-400">02 Flagship Systems</span>
+          </p>
 
-          <motion.h2
-            variants={itemFadeUp}
-            className="text-3xl sm:text-4xl md:text-5xl font-black text-white tracking-tight mb-3 sm:mb-4 break-words"
-          >
-            Engineered <span className="text-transparent bg-clip-text bg-gradient-to-r from-cyan-400 via-blue-500 to-emerald-400">Deployments</span>
-          </motion.h2>
-
-          <motion.p
-            variants={itemFadeUp}
-            className="text-slate-400 text-xs sm:text-sm md:text-base max-w-2xl mx-auto px-2 leading-relaxed font-medium break-words"
-          >
-            High-impact, production-grade cloud architectures built for real-world reliability, instant user onboarding, and sub-second performance.
-          </motion.p>
+          <h2 className="font-[family-name:var(--font-space)] text-4xl sm:text-5xl lg:text-[3.5rem] font-bold tracking-tight leading-[1.04] text-slate-900 dark:text-white">
+            Engineered to Ship.
+            <span className="block text-slate-400 dark:text-slate-500 font-medium">
+              Built for Real Users.
+            </span>
+          </h2>
         </motion.div>
 
-        {/* Dual Project Cards Showcase - Both Simultaneously Visible & Zoom Stable */}
-        <motion.div
-          variants={staggerContainer}
-          initial="hidden"
-          whileInView="visible"
-          viewport={{ once: true, margin: '-40px' }}
-          className="grid grid-cols-1 lg:grid-cols-2 gap-6 sm:gap-8 items-stretch min-w-0"
+        <motion.p
+          initial={{ opacity: 0, y: 18 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          viewport={{ once: true, amount: 0.3 }}
+          transition={{ duration: 0.65, delay: 0.1, ease: [0.22, 1, 0.36, 1] }}
+          className="text-sm sm:text-base text-slate-600 dark:text-slate-400 max-w-md leading-relaxed lg:text-right"
         >
-          {projectsData.map((project) => (
-            <ProjectCard
-              key={project.id}
-              project={project}
-              onOpenModal={handleOpenModal}
-            />
-          ))}
-        </motion.div>
+          End-to-end production platforms architected for zero-friction performance, resilient cloud sync, and real-world daily usage.
+        </motion.p>
       </div>
 
-      {/* Accessible Detail Modal */}
+      {/* Full-Width Alternating Editorial Showcase Rows */}
+      <div className="space-y-12 sm:space-y-16 lg:space-y-20">
+        {projectsData.map((project, idx) => (
+          <ProjectCard
+            key={project.id}
+            project={project}
+            index={idx}
+            onOpenDetail={handleOpenDetail}
+          />
+        ))}
+      </div>
+
+      {/* Liquid Glass Case Study Modal */}
       <AnimatePresence>
         {selectedProject && (
           <ProjectDetailModal
             project={selectedProject}
-            onClose={handleCloseModal}
-            triggerElement={triggerEl}
+            onClose={handleCloseDetail}
+            triggerElement={triggerElementRef.current}
           />
         )}
       </AnimatePresence>
