@@ -1,5 +1,6 @@
-# Robots.txt for ImPrince Tectra (Prince Raj | AI Developer)
+# Robots.txt for imprince.me (Prince Raj & Tectra AI)
 User-agent: *
 Allow: /
+Allow: /chat
 
 Sitemap: https://imprince.me/sitemap.xml

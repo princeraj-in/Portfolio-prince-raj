@@ -1,4 +1,5 @@
 import express from "express";
+import fs from "fs";
 import path from "path";
 import { createServer as createViteServer } from "vite";
 import chatHandler from "./api/chat.js";
@@ -20,9 +21,32 @@ async function startServer() {
       server: { middlewareMode: true },
       appType: "spa",
     });
+
+    // Serve dedicated Tectra AI HTML for /chat and /chat/ in dev
+    app.get(["/chat", "/chat/"], async (req, res, next) => {
+      try {
+        const chatHtmlPath = path.resolve(process.cwd(), "chat/index.html");
+        const rawHtml = fs.readFileSync(chatHtmlPath, "utf-8");
+        const html = await vite.transformIndexHtml(req.originalUrl, rawHtml);
+        res.status(200).set({ "Content-Type": "text/html" }).end(html);
+      } catch (err) {
+        next(err);
+      }
+    });
+
     app.use(vite.middlewares);
   } else {
     const distPath = path.join(process.cwd(), "dist");
+    const chatDistHtml = path.join(distPath, "chat", "index.html");
+
+    // Serve dedicated Tectra AI HTML for /chat and /chat/ before static/SPA fallback
+    app.get(["/chat", "/chat/"], (_req, res) => {
+      if (fs.existsSync(chatDistHtml)) {
+        return res.sendFile(chatDistHtml);
+      }
+      return res.sendFile(path.join(distPath, "index.html"));
+    });
+
     app.use(express.static(distPath));
     app.get("*", (_req, res) => {
       res.sendFile(path.join(distPath, "index.html"));

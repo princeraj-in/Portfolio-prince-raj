@@ -252,7 +252,7 @@ export const ChatPage: React.FC<ChatPageProps> = ({ onNavigate }) => {
                 <span className="inline-flex items-center gap-1.5 sm:gap-2 px-2.5 sm:px-3.5 py-0.5 sm:py-1 rounded-full bg-gradient-to-r from-cyan-500/20 via-blue-500/20 to-indigo-500/20 border border-cyan-400/40 shadow-[0_0_20px_rgba(6,182,212,0.35)]">
                   <span className="w-2 h-2 rounded-full bg-emerald-400 animate-pulse shadow-[0_0_8px_#34d399]" />
                   <strong className="text-xs sm:text-sm font-black tracking-wide text-transparent bg-clip-text bg-gradient-to-r from-cyan-300 via-white to-blue-200 uppercase drop-shadow-[0_0_10px_rgba(6,182,212,0.5)]">
-                    Tetra AI
+                    Tectra AI
                   </strong>
                 </span>
               </div>
@@ -329,7 +329,7 @@ export const ChatPage: React.FC<ChatPageProps> = ({ onNavigate }) => {
 
               <div>
                 <h2 className="text-2xl sm:text-3xl font-black text-white tracking-tight">
-                  Welcome to <span className="bg-clip-text text-transparent bg-gradient-to-r from-cyan-400 via-blue-400 to-indigo-300">Tetra AI</span>
+                  Welcome to <span className="bg-clip-text text-transparent bg-gradient-to-r from-cyan-400 via-blue-400 to-indigo-300">Tectra AI</span>
                 </h2>
                 <p className="text-xs sm:text-sm text-slate-300 max-w-xl mx-auto mt-1.5 leading-relaxed font-normal">
                   The official portfolio intelligence engine for <strong>Prince Raj</strong>. Ask deep technical questions regarding autonomous agent swarms, production platforms, full-stack architectures, or direct hire opportunities.
@@ -577,7 +577,7 @@ export const ChatPage: React.FC<ChatPageProps> = ({ onNavigate }) => {
               value={input}
               onChange={(e) => setInput(e.target.value)}
               onKeyDown={handleKeyDown}
-              placeholder={isListening ? 'Listening to voice...' : 'Ask Tetra AI anything about Prince Raj...'}
+              placeholder={isListening ? 'Listening to voice...' : 'Ask Tectra AI anything about Prince Raj...'}
               disabled={isLoading}
               className="w-full bg-transparent border-none px-3 py-2 text-xs sm:text-sm text-slate-100 placeholder-slate-500 focus:outline-none focus:ring-0 disabled:opacity-50 font-medium"
             />
@@ -598,7 +598,7 @@ export const ChatPage: React.FC<ChatPageProps> = ({ onNavigate }) => {
           <div className="flex items-center justify-between mt-2.5 px-1.5 text-[11px] text-slate-400 font-mono">
             <span className="flex items-center gap-1.5 text-cyan-400 font-semibold">
               <Sparkles className="w-3 h-3 text-cyan-400" />
-              Tetra AI
+              Tectra AI
             </span>
             <span className="hidden xs:inline text-slate-400 font-medium">
               ImPrince Tectra • Autonomous Portfolio

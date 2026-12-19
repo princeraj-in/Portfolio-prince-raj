@@ -3,7 +3,7 @@
  * SPDX-License-Identifier: Apache-2.0
  */
 
-import React from 'react';
+import React, { useEffect } from 'react';
 import { ThemeProvider } from './components/ThemeProvider';
 import { Navbar } from './components/Navbar';
 import { FuturisticParticlesBackground } from './components/ui/FuturisticParticlesBackground';
@@ -18,10 +18,15 @@ import { ProfileChatbot } from './components/ui/ProfileChatbot';
 import { ChatPage } from './components/ChatPage';
 import { useNavigation } from './lib/navigation';
 import { useSmoothScroll } from './lib/smooth-scroll';
+import { applyRouteSeo } from './lib/seo';
 
 export default function App() {
   const { pathname, navigate } = useNavigation();
   useSmoothScroll();
+
+  useEffect(() => {
+    applyRouteSeo(pathname);
+  }, [pathname]);
 
   return (
     <ThemeProvider defaultTheme="dark" storageKey="vite-ui-theme">

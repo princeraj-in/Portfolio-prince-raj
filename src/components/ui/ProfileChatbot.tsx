@@ -279,7 +279,7 @@ export const ProfileChatbot: React.FC<ProfileChatbotProps> = ({ onNavigate }) =>
             {/* Floating Luxury Tooltip on Hover */}
             <div className="absolute -top-12 right-0 hidden group-hover:flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-slate-950/95 border border-cyan-500/40 text-xs font-semibold text-cyan-200 shadow-[0_12px_30px_rgba(0,0,0,0.8)] backdrop-blur-2xl whitespace-nowrap pointer-events-none transition-all duration-300">
               <Sparkles className="w-3.5 h-3.5 text-cyan-400 animate-spin" style={{ animationDuration: '6s' }} />
-              <span>Ask Tetra AI Assistant</span>
+              <span>Ask Tectra AI Assistant</span>
               <span className="w-1.5 h-1.5 rounded-full bg-emerald-400 animate-pulse" />
             </div>
 
@@ -290,7 +290,7 @@ export const ProfileChatbot: React.FC<ProfileChatbotProps> = ({ onNavigate }) =>
               whileHover={{ scale: 1.06, y: -2 }}
               whileTap={{ scale: 0.94 }}
               className="relative w-14 h-14 sm:w-16 sm:h-16 rounded-full p-[2px] overflow-hidden shadow-[0_10px_35px_rgba(6,182,212,0.45)] hover:shadow-[0_15px_45px_rgba(6,182,212,0.7)] transition-shadow duration-500 cursor-pointer flex items-center justify-center select-none"
-              aria-label="Open Tetra AI Assistant"
+              aria-label="Open Tectra AI Assistant"
             >
               {/* Rotating Conic Gradient Border */}
               <motion.div
@@ -365,7 +365,7 @@ export const ProfileChatbot: React.FC<ProfileChatbotProps> = ({ onNavigate }) =>
                     <span className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-gradient-to-r from-cyan-500/20 via-blue-500/20 to-indigo-500/20 border border-cyan-400/40 shadow-[0_0_16px_rgba(6,182,212,0.3)]">
                       <span className="w-2 h-2 rounded-full bg-emerald-400 animate-pulse shadow-[0_0_8px_#34d399]" />
                       <strong className="text-xs sm:text-sm font-black tracking-wide text-transparent bg-clip-text bg-gradient-to-r from-cyan-300 via-white to-blue-200 uppercase drop-shadow-[0_0_10px_rgba(6,182,212,0.5)]">
-                        Tetra AI
+                        Tectra AI
                       </strong>
                     </span>
                   </div>
@@ -685,7 +685,7 @@ export const ProfileChatbot: React.FC<ProfileChatbotProps> = ({ onNavigate }) =>
                       value={input}
                       onChange={(e) => setInput(e.target.value)}
                       onKeyDown={handleKeyDown}
-                      placeholder={isListening ? 'Listening to voice...' : 'Ask Tetra AI anything about Prince Raj...'}
+                      placeholder={isListening ? 'Listening to voice...' : 'Ask Tectra AI anything about Prince Raj...'}
                       disabled={isLoading}
                       className="w-full bg-transparent border-none px-2 py-1.5 text-xs sm:text-sm text-slate-100 placeholder-slate-500 focus:outline-none focus:ring-0 disabled:opacity-50 font-medium"
                     />
@@ -706,7 +706,7 @@ export const ProfileChatbot: React.FC<ProfileChatbotProps> = ({ onNavigate }) =>
                   <div className="flex items-center justify-between mt-2 px-1 text-[10px] text-slate-400 font-mono">
                     <span className="flex items-center gap-1.5 text-cyan-400 font-semibold">
                       <Sparkles className="w-2.5 h-2.5 text-cyan-400" />
-                      Tetra AI
+                      Tectra AI
                     </span>
                     <span className="text-slate-400 truncate max-w-[160px] sm:max-w-none text-right">
                       ImPrince Tectra • Autonomous Portfolio
